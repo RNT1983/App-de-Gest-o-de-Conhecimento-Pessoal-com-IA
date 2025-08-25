@@ -1,0 +1,1 @@
+# App-de-Gest-o-de-Conhecimento-Pessoal-com-IA
